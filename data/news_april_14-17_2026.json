@@ -1,0 +1,151 @@
+{
+  "week": "April 14-17, 2026",
+  "curated_date": "2026-04-17",
+  "total_headlines": 10,
+  "headlines": [
+    {
+      "rank": 1,
+      "title": "Claude Opus 4.7 released with 87.6% SWE-bench score, 1M token context, and 3.3x higher-resolution vision",
+      "category": "Model Release",
+      "source": "Anthropic",
+      "date": "2026-04-17",
+      "significance": "High",
+      "key_metrics": {
+        "swe_bench_verified": "87.6%",
+        "context_tokens": "1000000",
+        "vision_resolution_improvement": "3.3x"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Stanford AI Index 2026: China nearly closes AI gap with US to just 2.7%, reshaping global AI competition",
+      "category": "Research Report",
+      "source": "Stanford HAI",
+      "date": "2026-04-15",
+      "significance": "High",
+      "key_metrics": {
+        "performance_gap": "2.7%",
+        "adoption_rate": "88% of organizations",
+        "consumer_value": "$172 billion annually"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "NVIDIA unveils Ising - world's first open-source AI models for quantum computing with 2.5x faster error correction",
+      "category": "Hardware/Tools",
+      "source": "NVIDIA",
+      "date": "2026-04-16",
+      "significance": "High",
+      "key_metrics": {
+        "speed_improvement": "2.5x",
+        "accuracy_improvement": "3x",
+        "adopters": ["Harvard", "Fermilab", "Lawrence Berkeley Lab", "IQM Quantum"]
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Meta develops AI clone of Mark Zuckerberg to advise employees and represent CEO decision-making at scale",
+      "category": "Corporate AI",
+      "source": "Meta",
+      "date": "2026-04-16",
+      "significance": "Medium-High",
+      "key_metrics": {
+        "scope": "Internal employee interactions",
+        "capabilities": ["Advisory", "Public statements", "Decision-making framework"]
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Novo Nordisk partners with OpenAI to integrate generative AI across drug discovery, trials, and manufacturing",
+      "category": "Enterprise Partnership",
+      "source": "Novo Nordisk/OpenAI",
+      "date": "2026-04-16",
+      "significance": "High",
+      "key_metrics": {
+        "deployment_timeline": "End of 2026",
+        "scope": ["Drug discovery", "Clinical trials", "Manufacturing", "Supply chain", "Commercial operations"]
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Google launches Chrome AI Mode upgrade for seamless, tabless web interaction with intelligent browsing assistance",
+      "category": "Product Feature",
+      "source": "Google",
+      "date": "2026-04-16",
+      "significance": "Medium",
+      "key_metrics": {
+        "platform": "Chrome browser",
+        "feature": "Seamless AI-powered web browsing"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Avid and Google Cloud announce partnership integrating agentic AI into media and entertainment creative tools",
+      "category": "Strategic Partnership",
+      "source": "Avid/Google Cloud",
+      "date": "2026-04-16",
+      "significance": "High",
+      "key_metrics": {
+        "duration": "Multi-year",
+        "target_industry": "Media and Entertainment",
+        "focus": "AI-assisted creative workflows"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Generative AI adoption reaches 88% among organizations; consumer value triples to $172B annually by 2026",
+      "category": "Market Adoption",
+      "source": "Multiple Industry Reports",
+      "date": "2026-04-15",
+      "significance": "High",
+      "key_metrics": {
+        "org_adoption_rate": "88%",
+        "prior_year_adoption": "71%",
+        "annual_consumer_value": "$172 billion",
+        "yoy_consumer_value_growth": "3x"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Google develops PaperOrchestra - multi-agent AI framework that auto-generates full research manuscripts",
+      "category": "Research Tool",
+      "source": "Google Research",
+      "date": "2026-04-16",
+      "significance": "Medium",
+      "key_metrics": {
+        "type": "Multi-agent framework",
+        "input": "Unstructured materials (idea summaries, experiment logs)",
+        "output": "Full research manuscripts"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "2026 Global Quantum and AI Challenge launches to accelerate practical enterprise quantum-AI use cases",
+      "category": "Competition/Initiative",
+      "source": "Multiple Technology Companies",
+      "date": "2026-04-16",
+      "significance": "Medium",
+      "key_metrics": {
+        "focus": "Enterprise quantum-AI applications",
+        "goal": "Practical use case acceleration"
+      }
+    }
+  ],
+  "insights": {
+    "market_adoption": {
+      "org_adoption_rate": "88%",
+      "population_adoption_rate": "53%",
+      "annual_consumer_value": "$172 billion"
+    },
+    "technical_breakthroughs": [
+      "Claude Opus 4.7 wins 12 of 14 benchmarks",
+      "GPT-5.4 scores 83% on GDPVal (human-expert level)",
+      "Specialized domain models: Bio-GenAI, Juris-GenAI with near-zero hallucinations"
+    ],
+    "competitive_landscape": [
+      "Top labs: Anthropic (leads), xAI, Google, OpenAI",
+      "China closes AI performance gap to 2.7%",
+      "Model development focusing on specialized domains"
+    ]
+  }
+}
